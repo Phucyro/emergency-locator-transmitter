@@ -1,0 +1,29 @@
+# PSoC Creator generated output
+*.cydsn/Generated_Source/
+*.cydsn/CortexM3/
+*.cydsn/codegentemp/
+*.cydsn/autoseltemp/
+*.cydsn/Export/
+Debug/
+Release/
+
+# Fitter, reports, logs
+*.cyfit
+*.rpt
+*.svd
+*.cycdx
+*_timing.html
+*.log
+
+# Build artefacts
+*.o
+*.a
+*.elf
+*.hex
+*.lst
+*.map
+*.bak
+
+# Per-user workspace state
+*.cywrk.*
+*.cyprj.*
